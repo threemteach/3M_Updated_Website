@@ -124,9 +124,10 @@ export default function Navbar() {
 
   /* ===== Mobile Bottom Nav ===== */
   return (
-    <>
-      <div className="mobile-logo" />
-      <nav className="mobile-bottom-nav" aria-label="Mobile navigation">
+      <>
+        <div className="mobile-logo" />
+        <a href="#contact" className="mobile-contact-btn">Contact</a>
+        <nav className="mobile-bottom-nav" aria-label="Mobile navigation">
         <div
           className="bottom-nav-container"
           style={{
